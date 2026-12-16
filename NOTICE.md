@@ -10,3 +10,5 @@ Thanks to kb4 and corpseletter for [Vokriinator](https://www.nexusmods.com/skyri
 - Simon Magus — [Adamant](https://www.nexusmods.com/skyrimspecialedition/mods/30191) and [Mysticism](https://www.nexusmods.com/skyrimspecialedition/mods/27839)
 
 The MIT license covers the original planner code and artwork by 0nlyQ. Skyrim belongs to Bethesda and its respective rights holders. Mod names, perk wording and other third-party material remain the property of their respective authors.
+
+The planner uses embedded fonts. Their licenses are included in index.html.
